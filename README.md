@@ -32,6 +32,8 @@ The script analyzes the sentence `"I love coding"` and prints the predicted sent
 ### How it works
 `pipeline("sentiment-analysis", device=-1)` loads a pre-trained transformer model for sentiment classification. Setting `device=-1` explicitly forces the model to run on CPU rather than GPU, which prevents CUDA-related errors on machines without a compatible graphics card.
 
+Note: This project was developed with AI assistance as part of my learning process
+
 ---
 
 ## 🇩🇪 Deutsch
@@ -59,6 +61,8 @@ Das Skript analysiert den Satz `"I love coding"` und gibt das vorhergesagte Sent
 ### Funktionsweise
 `pipeline("sentiment-analysis", device=-1)` lädt ein vortrainiertes Transformer-Modell zur Sentiment-Klassifizierung. Durch `device=-1` wird das Modell ausdrücklich gezwungen, auf der CPU statt der GPU zu laufen, wodurch CUDA-bezogene Fehler auf Rechnern ohne kompatible Grafikkarte vermieden werden.
 
+Hinweis Dieses Projekt wurde im Rahmen meines Lernprozesses mit KI-Unterstützung entwickelt
+
 ---
 
 ## 🇹🇷 Türkçe
@@ -85,3 +89,5 @@ Script, `"I love coding"` cümlesini analiz eder ve tahmin edilen duygu etiketin
 
 ### Nasıl çalışır?
 `pipeline("sentiment-analysis", device=-1)`, duygu sınıflandırması için önceden eğitilmiş bir transformer modelini yükler. `device=-1` ayarı, modelin GPU yerine açıkça CPU üzerinde çalışmasını sağlar, bu da uyumlu bir ekran kartı olmayan makinelerde CUDA ile ilgili hataları önler.
+
+Not Bu proje öğrenme sürecimin bir parçası olarak yapay zeka desteğiyle geliştirilmiştir
